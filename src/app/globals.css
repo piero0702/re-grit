@@ -61,6 +61,19 @@ textarea {
   font-size: 16px;
 }
 
+/* iOS installed app: the layout viewport can be shorter than the screen (it loses the
+   status bar height), so `bottom: 0` floats above the edge. 100vh is the full screen there.
+   For fixed elements, 100% is the layout viewport, so this is the (negative) missing offset. */
+:root {
+  --screen-bottom: 0px;
+}
+@media (display-mode: standalone) {
+  :root {
+    --screen-bottom: min(0px, 100% - 100vh);
+    min-height: 100vh;
+  }
+}
+
 .pb-safe {
   padding-bottom: calc(env(safe-area-inset-bottom) + 0.5rem);
 }

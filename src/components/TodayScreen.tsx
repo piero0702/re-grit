@@ -152,7 +152,7 @@ export function TodayScreen() {
       <Link
         href="/habits/new"
         aria-label="Nuevo hábito"
-        className="fixed bottom-24 right-5 z-20 flex size-14 items-center justify-center rounded-full bg-accent text-white shadow-lg shadow-accent/30 active:scale-95"
+        className="fixed bottom-[calc(var(--screen-bottom)+6rem)] right-5 z-20 flex size-14 items-center justify-center rounded-full bg-accent text-white shadow-lg shadow-accent/30 active:scale-95"
         style={{ marginBottom: "env(safe-area-inset-bottom)" }}
       >
         <Plus className="size-7" strokeWidth={2.5} />

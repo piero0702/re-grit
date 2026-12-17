@@ -14,7 +14,7 @@ const tabs = [
 export function BottomNav() {
   const path = usePathname();
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-surface/90 backdrop-blur-xl pb-safe">
+    <nav className="fixed inset-x-0 bottom-(--screen-bottom) z-30 border-t border-border bg-surface/90 backdrop-blur-xl pb-safe">
       <div className="mx-auto flex max-w-xl justify-around pt-2">
         {tabs.map(({ href, label, Icon }) => {
           const active = href === "/" ? path === "/" : path.startsWith(href);
